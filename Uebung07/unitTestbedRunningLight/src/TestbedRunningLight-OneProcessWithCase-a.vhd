@@ -29,9 +29,9 @@ begin -- OneProcessWithCase
       inResetAsync   => Reset,
       oState         => State);
 
-    LEDR0          <= State(0);
-    LEDR1          <= State(1);
-    LEDR2          <= State(2);
+    LEDR0          <= not State(0);
+    LEDR1          <= not State(1);
+    LEDR2          <= not State(2);
     
 
 end architecture OneProcessWithCase;
