@@ -13,25 +13,26 @@ architecture TwoProcessesHandmade of RunningLight is
 
 begin  -- architecture TwoProcessesHandmade
 
-  -- Prozess 1: Zustandsüberführungsfunktion (Logikgleichungen aus dem KV-Diagramm)
+  -- A = State(2), B = State(1), C = State(0)
   NextStateLogic : process (State) is
   begin
-    NextState(0) <= State(2);
-    NextState(1) <= State(0);
-    NextState(2) <= State(1);
+    NextState(2) <= (not State(2) and not State(1) and not State(0)) or
+                    (not State(2) and     State(1) and     State(0));
+    NextState(1) <= (not State(2) and State(0)) or
+                    (    State(2) and not State(1));
+    NextState(0) <= (not State(2) and State(0)) or
+                    (not State(2) and State(1));
   end process NextStateLogic;
 
-  -- Prozess 2: Zustandsregister mit asynchronem Reset
-  StateRegister : process (iClk, inResetAsync) is
+  StateRegister : process (inResetAsync, iClk) is
   begin
-    if inResetAsync = '0' then
-      State <= "001";
+    if inResetAsync = not('1') then
+      State <= "000";
     elsif rising_edge(iClk) then
       State <= NextState;
     end if;
   end process StateRegister;
 
-  -- Ausgabe
   oState <= State;
 
 end architecture TwoProcessesHandmade;

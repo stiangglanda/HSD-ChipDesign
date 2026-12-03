@@ -12,28 +12,28 @@ architecture TwoProcessesWithCase of RunningLight is
 
 begin  -- architecture TwoProcessesWithCase
 
-  -- Prozess 1: Zustandsüberführungsfunktion mit case statement
   NextStateLogic : process (State) is
   begin
     case State is
-      when "001"  => NextState <= "010";
-      when "010"  => NextState <= "100";
-      when "100"  => NextState <= "001";
-      when others => NextState <= "001";
+      when "000"  => NextState <= "100";
+      when "100"  => NextState <= "010";
+      when "010"  => NextState <= "001";
+      when "001"  => NextState <= "011";
+      when "011"  => NextState <= "111";
+      when "111"  => NextState <= "000";
+      when others => NextState <= "XXX";
     end case;
   end process NextStateLogic;
 
-  -- Prozess 2: Zustandsregister mit asynchronem Reset
-  StateRegister : process (iClk, inResetAsync) is
+  StateRegister : process (inResetAsync, iClk) is
   begin
-    if inResetAsync = '0' then
-      State <= "001";
+    if inResetAsync = not('1') then
+      State <= "000";
     elsif rising_edge(iClk) then
       State <= NextState;
     end if;
   end process StateRegister;
 
-  -- Ausgabe
   oState <= State;
 
 end architecture TwoProcessesWithCase;

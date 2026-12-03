@@ -13,22 +13,23 @@ architecture OneProcessWithCase of RunningLight is
 
 begin  -- architecture OneProcessWithCase
 
-  -- Ein Prozess: Zustandsregister und Zustandsüberführung zusammen
-  StateMachine : process (iClk, inResetAsync) is
+  ChangeToNextState : process (inResetAsync, iClk) is
   begin
-    if inResetAsync = '0' then
-      State <= "001";
+    if inResetAsync = not('1') then
+      State <= "000";
     elsif rising_edge(iClk) then
       case State is
-        when "001"  => State <= "010";
-        when "010"  => State <= "100";
-        when "100"  => State <= "001";
-        when others => State <= "001";
+        when "000"  => State <= "100";
+        when "100"  => State <= "010";
+        when "010"  => State <= "001";
+        when "001"  => State <= "011";
+        when "011"  => State <= "111";
+        when "111"  => State <= "000";
+        when others => State <= "XXX";
       end case;
     end if;
-  end process StateMachine;
+  end process ChangeToNextState;
 
-  -- Ausgabe
   oState <= State;
 
 end architecture OneProcessWithCase;
