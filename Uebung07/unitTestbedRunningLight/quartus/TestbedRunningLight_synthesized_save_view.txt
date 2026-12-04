@@ -1,0 +1,125 @@
+# File saved with Nlview 7.9.1 2025-07-03 36fdeb9b55 VDI=45 GEI=38 GUI=QT:6.8.6
+#  -curmodule
+# non-default properties - (restore without -noprops)
+property -colorscheme classic
+property attrcolor #06476f
+property autobundle 129
+property backgroundcolor #ffffff
+property boxcolor0 #2d2d2d
+property boxhierpins 3
+property boxinstcolor #000000
+property boxpincolor #06476f
+property buscolor #2d2d2d
+property buswidthlimit 0
+property createnetattrdsp 1024
+property createvconn 65
+property decorate 1
+property elidetext 1
+property fillcolor1 #73acac
+property fillcolor2 #81bf5f
+property fillcolor3 #dce6dc
+property fillcolor4 #ffff00
+property fillcolor5 #c0c0c0
+property fillcolor6 #b3a9fe
+property fillcolor7 #f0b0d2
+property fillcolor8 #adadad
+property fillcolor9 #a9feff
+property fillcolor10 #e5ffff
+property instattrmax -1
+property netcolor #2d2d2d
+property netindicators 15
+property netindicatorsize 3
+property nohiernegpins 0
+property overlaycolor #2d2d2d
+property pbuscolor #0000ff
+property pbusnamecolor #000000
+property pinattrmax -1
+property portcolor #0000ff
+property portnamecolor #000000
+property ripattrmax -1
+property rippercolor #000000
+property rubberbandcolor #00aaff
+property selectionappearance 6
+property selectioncolor #aa1027
+property shadowstyle 1
+property sheetheight 34
+property sheetwidth 44
+property showpagenumbers 1
+property showripindex 1
+property showvconn 1
+#
+module new _1 filter_view
+load symbol auto_fab_0_2 {} HIERBOX pin conf_reset_31 output.right fillcolor 2 fillregion 3
+load symbol uTestbed_7 {} HIERBOX pin iClk_33 input.left pin ResetReleaseIpInst:reset_sync_n[1]_36 input.left pinBus State[0..2]~_wirecell_42 output.right 3 State[0]~_wirecell_38 State[1]~_wirecell_39 State[2]~_wirecell_40 fillcolor 2 fillregion 3
+load symbol ResetReleaseIpInst_8 {} HIERBOX pin auto_fab_0:conf_reset_32 input.left pin iClk_34 input.left pin inKey2_37 input.left pin reset_sync_n[1]_35 output.right fillcolor 2 fillregion 3
+load symbol Mux_2~0_12 {} BOX pin DATAA_10 input.left pin DATAB_11 input.left pin DATAC_12 input.left pin COMBOUT_4 output.right fillcolor 6
+load symbol Mux_1~0_13 {} BOX pin DATAA_13 input.left pin DATAB_14 input.left pin COMBOUT_5 output.right fillcolor 6
+load symbol Mux_0~0_14 {} BOX pin DATAA_15 input.left pin DATAB_16 input.left pin DATAC_17 input.left pin COMBOUT_6 output.right fillcolor 6
+load symbol State[0]~_wirecell_15 {} BOX pin DATAA_18 input.left pin COMBOUT_7 output.right fillcolor 6
+load symbol State[1]~_wirecell_16 {} BOX pin DATAA_19 input.left pin COMBOUT_8 output.right fillcolor 6
+load symbol State[2]~_wirecell_17 {} BOX pin DATAA_20 input.left pin COMBOUT_9 output.right fillcolor 6
+load symbol State[0]_9 {} GEN pin CLK_1 input.clk.left pin D_2 input.left pin CLRN_3 input.bot pin Q_1 output.right fillcolor 7
+load symbol State[1]_10 {} GEN pin CLK_4 input.clk.left pin D_5 input.left pin CLRN_6 input.bot pin Q_2 output.right fillcolor 7
+load symbol State[2]_11 {} GEN pin CLK_7 input.clk.left pin D_8 input.left pin CLRN_9 input.bot pin Q_3 output.right fillcolor 7
+load port iClk_25 input -attr @name iClk -pg 1 -lvl 0 -x 0 -y 100
+load port inKey2_26 input -attr @name inKey2 -pg 1 -lvl 0 -x 0 -y 120
+load portBus LEDR[0..2]_41 output 3 LEDR0_22 LEDR1_23 LEDR2_24 -attr @name LEDR[0..2] -portAttr LEDR0_22 @name LEDR0 -portAttr LEDR1_23 @name LEDR1 -portAttr LEDR2_24 @name LEDR2 -pg 1 -lvl 4 -x 2140 -y 80
+load inst auto_fab_0_2 auto_fab_0_2 {} -autohide -attr @name auto_fab_0 -attr @cell (alt_sld_fab_0) -pinAttr conf_reset_31 @name conf_reset -hierPinAttr conf_reset_31 @name conf_reset -pg 1 -lvl 1 -x 40 -y 50
+load inst uTestbed_7 uTestbed_7 {} -unfold -autohide -attr @name uTestbed -attr @cell (RunningLight) -pinAttr iClk_33 @name iClk -pinAttr ResetReleaseIpInst:reset_sync_n[1]_36 @name ResetReleaseIpInst:reset_sync_n[1] -pinBusAttr State[0..2]~_wirecell_42 @name State[0..2]~_wirecell -pinAttr State[0]~_wirecell_38 @name State[0]~_wirecell -pinAttr State[1]~_wirecell_39 @name State[1]~_wirecell -pinAttr State[2]~_wirecell_40 @name State[2]~_wirecell -hierPinAttr iClk_33 @name iClk -hierPinAttr ResetReleaseIpInst:reset_sync_n[1]_36 @name ResetReleaseIpInst:reset_sync_n[1] -hierPinBusAttr State[0..2]~_wirecell_42 @name State[0..2]~_wirecell -hierPinAttr State[0]~_wirecell_38 @name State[0]~_wirecell -hierPinAttr State[1]~_wirecell_39 @name State[1]~_wirecell -hierPinAttr State[2]~_wirecell_40 @name State[2]~_wirecell -pg 1 -lvl 3 -x 730 -y 70
+load inst ResetReleaseIpInst_8 ResetReleaseIpInst_8 {} -autohide -attr @name ResetReleaseIpInst -attr @cell (ResetReleaseIP) -pinAttr auto_fab_0:conf_reset_32 @name auto_fab_0:conf_reset -pinAttr iClk_34 @name iClk -pinAttr inKey2_37 @name inKey2 -pinAttr reset_sync_n[1]_35 @name reset_sync_n[1] -hierPinAttr auto_fab_0:conf_reset_32 @name auto_fab_0:conf_reset -hierPinAttr iClk_34 @name iClk -hierPinAttr inKey2_37 @name inKey2 -hierPinAttr reset_sync_n[1]_35 @name reset_sync_n[1] -pg 1 -lvl 2 -x 340 -y 50
+load inst uTestbed_7|Mux_2~0_12 Mux_2~0_12 {} -hier uTestbed_7 -attr @name Mux_2~0 -attr @cell {} -pinAttr DATAA_10 @name DATAA -pinAttr DATAB_11 @name DATAB -pinAttr DATAC_12 @name DATAC -pinAttr COMBOUT_4 @name COMBOUT -pg 1 -lvl 5 -x 1530 -y 150
+load inst uTestbed_7|Mux_1~0_13 Mux_1~0_13 {} -hier uTestbed_7 -attr @name Mux_1~0 -attr @cell {} -pinAttr DATAA_13 @name DATAA -pinAttr DATAB_14 @name DATAB -pinAttr COMBOUT_5 @name COMBOUT -pg 1 -lvl 3 -x 1160 -y 60
+load inst uTestbed_7|Mux_0~0_14 Mux_0~0_14 {} -hier uTestbed_7 -attr @name Mux_0~0 -attr @cell {} -pinAttr DATAA_15 @name DATAA -pinAttr DATAB_16 @name DATAB -pinAttr DATAC_17 @name DATAC -pinAttr COMBOUT_6 @name COMBOUT -pg 1 -lvl 1 -x 810 -y 110
+load inst uTestbed_7|State[0]~_wirecell_15 State[0]~_wirecell_15 {} -hier uTestbed_7 -attr @name State[0]~_wirecell -attr @cell {} -pinAttr DATAA_18 @name DATAA -pinAttr COMBOUT_7 @name COMBOUT -pg 1 -lvl 7 -x 1820 -y 230
+load inst uTestbed_7|State[1]~_wirecell_16 State[1]~_wirecell_16 {} -hier uTestbed_7 -attr @name State[1]~_wirecell -attr @cell {} -pinAttr DATAA_19 @name DATAA -pinAttr COMBOUT_8 @name COMBOUT -pg 1 -lvl 7 -x 1820 -y 270
+load inst uTestbed_7|State[2]~_wirecell_17 State[2]~_wirecell_17 {} -hier uTestbed_7 -attr @name State[2]~_wirecell -attr @cell {} -pinAttr DATAA_20 @name DATAA -pinAttr COMBOUT_9 @name COMBOUT -pg 1 -lvl 7 -x 1820 -y 310
+load inst uTestbed_7|State[0]_9 State[0]_9 {} -hier uTestbed_7 -attr @name State[0] -attr @cell {} -pinAttr CLK_1 @name CLK -pinAttr D_2 @name D -pinAttr CLRN_3 @name CLRN -pinAttr Q_1 @name Q -pg 1 -lvl 6 -x 1700 -y 170
+load inst uTestbed_7|State[1]_10 State[1]_10 {} -hier uTestbed_7 -attr @name State[1] -attr @cell {} -pinAttr CLK_4 @name CLK -pinAttr D_5 @name D -pinAttr CLRN_6 @name CLRN -pinAttr Q_2 @name Q -pg 1 -lvl 4 -x 1350 -y 170
+load inst uTestbed_7|State[2]_11 State[2]_11 {} -hier uTestbed_7 -attr @name State[2] -attr @cell {} -pinAttr CLK_7 @name CLK -pinAttr D_8 @name D -pinAttr CLRN_9 @name CLRN -pinAttr Q_3 @name Q -pg 1 -lvl 2 -x 1020 -y 130
+load net conf_reset_8 -attr @name conf_reset -pin ResetReleaseIpInst_8 auto_fab_0:conf_reset_32 -pin auto_fab_0_2 conf_reset_31
+netloc conf_reset_8 1 1 1 NJ 60
+load net OUTPUT_14 -attr @name iClk -pin ResetReleaseIpInst_8 iClk_34 -port iClk_25 -pin uTestbed_7 iClk_33
+netloc OUTPUT_14 1 0 3 NJ 100 180 140 510
+load net reset_sync_n[1]_18 -attr @name reset_sync_n[1] -pin ResetReleaseIpInst_8 reset_sync_n[1]_35 -pin uTestbed_7 ResetReleaseIpInst:reset_sync_n[1]_36
+netloc reset_sync_n[1]_18 1 2 1 530 80n
+load net OUTPUT_23 -attr @name inKey2 -pin ResetReleaseIpInst_8 inKey2_37 -port inKey2_26
+netloc OUTPUT_23 1 0 2 NJ 120 200J
+load net State[0]~_wirecell_26 -attr @name State[0]~_wirecell -port LEDR0_22 -pin uTestbed_7 State[0]~_wirecell_38
+load net State[1]~_wirecell_28 -attr @name State[1]~_wirecell -port LEDR1_23 -pin uTestbed_7 State[1]~_wirecell_39
+load net State[2]~_wirecell_30 -attr @name State[2]~_wirecell -port LEDR2_24 -pin uTestbed_7 State[2]~_wirecell_40
+load net uTestbed_7|Q_9 -attr @name State[0]:Q -pin uTestbed_7|Mux_0~0_14 DATAA_15 -pin uTestbed_7|Mux_1~0_13 DATAA_13 -pin uTestbed_7|Mux_2~0_12 DATAA_10 -pin uTestbed_7|State[0]_9 Q_1 -pin uTestbed_7|State[0]~_wirecell_15 DATAA_18
+netloc uTestbed_7|Q_9 1 0 7 780 70 NJ 70 1130 110 NJ 110 1500 260 NJ 260 1790
+load net uTestbed_7|Q_10 -attr @name State[1]:Q -pin uTestbed_7|Mux_0~0_14 DATAB_16 -pin uTestbed_7|Mux_2~0_12 DATAB_11 -pin uTestbed_7|State[1]_10 Q_2 -pin uTestbed_7|State[1]~_wirecell_16 DATAA_19
+netloc uTestbed_7|Q_10 1 0 7 760 240 NJ 240 NJ 240 NJ 240 1440 280 NJ 280 NJ
+load net uTestbed_7|Q_11 -attr @name State[2]:Q -pin uTestbed_7|Mux_0~0_14 DATAC_17 -pin uTestbed_7|Mux_1~0_13 DATAB_14 -pin uTestbed_7|Mux_2~0_12 DATAC_12 -pin uTestbed_7|State[2]_11 Q_3 -pin uTestbed_7|State[2]~_wirecell_17 DATAA_20
+netloc uTestbed_7|Q_11 1 0 7 780 180 950J 220 1110 260 NJ 260 1460 320 NJ 320 NJ
+load net uTestbed_7|COMBOUT_12 -attr @name Mux_2~0:COMBOUT -pin uTestbed_7|Mux_2~0_12 COMBOUT_4 -pin uTestbed_7|State[0]_9 D_2
+netloc uTestbed_7|COMBOUT_12 1 5 1 N 180
+load net uTestbed_7|COMBOUT_13 -attr @name iClk -hierPin uTestbed_7 iClk_33 -pin uTestbed_7|State[0]_9 CLK_1 -pin uTestbed_7|State[1]_10 CLK_4 -pin uTestbed_7|State[2]_11 CLK_7
+netloc uTestbed_7|COMBOUT_13 1 0 6 NJ 220 990 200 NJ 200 1320 280 1480J 240 1670
+load net uTestbed_7|COMBOUT_17 -attr @name ResetReleaseIpInst:reset_sync_n[1] -hierPin uTestbed_7 ResetReleaseIpInst:reset_sync_n[1]_36 -pin uTestbed_7|State[0]_9 CLRN_3 -pin uTestbed_7|State[1]_10 CLRN_6 -pin uTestbed_7|State[2]_11 CLRN_9
+netloc uTestbed_7|COMBOUT_17 1 0 6 NJ 200 970J 180N 1130 220 NJ 220N NJ 220 N
+load net uTestbed_7|COMBOUT_19 -attr @name Mux_1~0:COMBOUT -pin uTestbed_7|Mux_1~0_13 COMBOUT_5 -pin uTestbed_7|State[1]_10 D_5
+netloc uTestbed_7|COMBOUT_19 1 3 1 1300 70n
+load net uTestbed_7|COMBOUT_20 -attr @name Mux_0~0:COMBOUT -pin uTestbed_7|Mux_0~0_14 COMBOUT_6 -pin uTestbed_7|State[2]_11 D_8
+netloc uTestbed_7|COMBOUT_20 1 1 1 N 140
+load net uTestbed_7|COMBOUT_25 -attr @name State[0]~_wirecell:COMBOUT -hierPin uTestbed_7 State[0]~_wirecell_38 -pin uTestbed_7|State[0]~_wirecell_15 COMBOUT_7
+load net uTestbed_7|COMBOUT_27 -attr @name State[1]~_wirecell:COMBOUT -hierPin uTestbed_7 State[1]~_wirecell_39 -pin uTestbed_7|State[1]~_wirecell_16 COMBOUT_8
+load net uTestbed_7|COMBOUT_29 -attr @name State[2]~_wirecell:COMBOUT -hierPin uTestbed_7 State[2]~_wirecell_40 -pin uTestbed_7|State[2]~_wirecell_17 COMBOUT_9
+load netBundle @uTestbed_7|COMBOUT_ 3 uTestbed_7|COMBOUT_25 uTestbed_7|COMBOUT_27 uTestbed_7|COMBOUT_29 -autobundled
+netbloc @uTestbed_7|COMBOUT_ 1 7 1 1960 240n
+load netBundle @State 3 State[0]~_wirecell_26 State[1]~_wirecell_28 State[2]~_wirecell_30 -autobundled
+netbloc @State 1 3 1 2120 80n
+levelinfo -pg 1 0 40 340 730 2140
+levelinfo -hier uTestbed_7 * 810 1020 1160 1350 1530 1700 1820 *
+pagesize -pg 1 -db -bbox -sgen -80 0 2240 370
+pagesize -hier uTestbed_7 -db -bbox -sgen 730 40 1990 340
+show
+fullfit
+#
+# initialize ictrl to current module _1 filter_view
+ictrl init _1 |
+ictrl property autohide 1
+ictrl property addSubpinInfo 1
+ictrl property addSubportInfo 1
+ictrl property addFillcolor12 0

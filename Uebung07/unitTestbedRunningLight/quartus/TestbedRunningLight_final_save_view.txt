@@ -1,0 +1,218 @@
+# File saved with Nlview 7.9.1 2025-07-03 36fdeb9b55 VDI=45 GEI=38 GUI=QT:6.8.6
+#  -curmodule
+# non-default properties - (restore without -noprops)
+property -colorscheme classic
+property attrcolor #06476f
+property autobundle 129
+property backgroundcolor #ffffff
+property boxcolor0 #2d2d2d
+property boxhierpins 3
+property boxinstcolor #000000
+property boxpincolor #06476f
+property buscolor #2d2d2d
+property buswidthlimit 0
+property createnetattrdsp 1024
+property createvconn 65
+property decorate 1
+property elidetext 1
+property fillcolor1 #73acac
+property fillcolor2 #81bf5f
+property fillcolor3 #dce6dc
+property fillcolor4 #ffff00
+property fillcolor5 #c0c0c0
+property fillcolor6 #b3a9fe
+property fillcolor7 #f0b0d2
+property fillcolor8 #adadad
+property fillcolor9 #a9feff
+property fillcolor10 #e5ffff
+property instattrmax -1
+property netcolor #2d2d2d
+property netindicators 15
+property netindicatorsize 3
+property nohiernegpins 0
+property overlaycolor #2d2d2d
+property pbuscolor #0000ff
+property pbusnamecolor #000000
+property pinattrmax -1
+property portcolor #0000ff
+property portnamecolor #000000
+property ripattrmax -1
+property rippercolor #000000
+property rubberbandcolor #00aaff
+property selectionappearance 6
+property selectioncolor #aa1027
+property shadowstyle 1
+property sheetheight 34
+property sheetwidth 44
+property showpagenumbers 1
+property showripindex 1
+property showvconn 1
+#
+module new _1 {}
+load symbol auto_fab_0_2 {} HIERBOX pin conf_reset_118 output.right fillcolor 2 fillregion 3
+load symbol uTestbed_7 {} HIERBOX pin iClk~input_125 input.left pin ResetReleaseIpInst:reset_sync_n[1]_124 input.left pinBus State[0..2]_129 output.right 3 State[0]_120 State[1]_121 State[2]_122 fillcolor 2 fillregion 3
+load symbol ResetReleaseIpInst_8 {} HIERBOX pin auto_fab_0:conf_reset_119 input.left pin iClk~input_126 input.left pin inKey2~input_127 input.left pin reset_sync_n[1]_123 output.right fillcolor 2 fillregion 3
+load symbol LEDR0~output_24 {} BOX pin I_26 input.neg.left pin O_27 output.right fillcolor 6
+load symbol LEDR1~output_29 {} BOX pin I_31 input.neg.left pin O_32 output.right fillcolor 6
+load symbol LEDR2~output_34 {} BOX pin I_36 input.neg.left pin O_37 output.right fillcolor 6
+load symbol iClk~input_39 {} BOX pin I_41 input.left pin O_42 output.right fillcolor 6
+load symbol inKey2~input_44 {} BOX pin I_46 input.left pin O_47 output.right fillcolor 6
+load symbol ~ALTERA_AS_DATA1~~obuf_52 {} BOX pin I_54 input.left pin OE_55 input.left pin O_56 output.right fillcolor 6
+load symbol ~ALTERA_AS_nCSO0,ALTERA_MSEL0~~obuf_59 {} BOX pin I_61 input.left pin O_62 output.right fillcolor 6
+load symbol ~ALTERA_AS_DATA2~~obuf_64 {} BOX pin I_66 input.left pin OE_67 input.left pin O_68 output.right fillcolor 6
+load symbol ~ALTERA_AS_DATA0~~obuf_71 {} BOX pin I_73 input.left pin OE_74 input.left pin O_75 output.right fillcolor 6
+load symbol ~ALTERA_AS_CLK~~obuf_78 {} BOX pin I_80 input.left pin O_81 output.right fillcolor 6
+load symbol ~ALTERA_AS_nCSO2,ALTERA_MSEL1~~obuf_83 {} BOX pin I_85 input.left pin O_86 output.right fillcolor 6
+load symbol ~CONF_DONE~~obuf_88 {} BOX pin I_90 input.left pin O_91 output.right fillcolor 6
+load symbol ~ALTERA_AS_nCSO1,ALTERA_MSEL2~~obuf_93 {} BOX pin I_95 input.left pin O_96 output.right fillcolor 6
+load symbol ~ALTERA_AS_DATA3~~obuf_98 {} BOX pin I_100 input.left pin OE_101 input.left pin O_102 output.right fillcolor 6
+load symbol ~ALTERA_AS_nCSO3~~obuf_105 {} BOX pin I_107 input.left pin O_108 output.right fillcolor 6
+load symbol ~ALTERA_AS_nRST~~obuf_110 {} BOX pin I_112 input.left pin O_113 output.right fillcolor 6
+load symbol LEDR0~pad_28 {} BOX pin PADIN_32 input.left pin SIMOUT_16 output.right fillcolor 1
+load symbol LEDR1~pad_33 {} BOX pin PADIN_36 input.left pin SIMOUT_20 output.right fillcolor 1
+load symbol LEDR2~pad_38 {} BOX pin PADIN_40 input.left pin SIMOUT_24 output.right fillcolor 1
+load symbol iClk~pad_43 {} BOX pin SIMIN_44 input.left pin PADOUT_28 output.right fillcolor 1
+load symbol inKey2~pad_48 {} BOX pin SIMIN_48 input.left pin PADOUT_32 output.right fillcolor 1
+load symbol ~ALTERA_OSC_CLK_1~~ibuf_50 {} BOX pin I_49 input.left fillcolor 1
+load symbol ~ALTERA_AS_DATA1~_51 {} BOX pin PADIN_50 input.left pin PADOUT_34 output.right fillcolor 1
+load symbol ~ALTERA_AS_DATA1~~ibuf_57 {} BOX pin I_56 input.left fillcolor 1
+load symbol ~ALTERA_AS_DATA2~_63 {} BOX pin PADIN_61 input.left pin PADOUT_42 output.right fillcolor 1
+load symbol ~ALTERA_AS_DATA2~~ibuf_69 {} BOX pin I_67 input.left fillcolor 1
+load symbol ~ALTERA_AS_DATA0~_70 {} BOX pin PADIN_68 input.left pin PADOUT_47 output.right fillcolor 1
+load symbol ~ALTERA_AS_DATA0~~ibuf_76 {} BOX pin I_74 input.left fillcolor 1
+load symbol ~ALTERA_AS_DATA3~_97 {} BOX pin PADIN_91 input.left pin PADOUT_64 output.right fillcolor 1
+load symbol ~ALTERA_AS_DATA3~~ibuf_103 {} BOX pin I_97 input.left fillcolor 1
+load port iClk_22 input -attr @name iClk -pg 1 -lvl 0 -x 0 -y 120
+load port inKey2_23 input -attr @name inKey2 -pg 1 -lvl 0 -x 0 -y 180
+load port ~ALTERA_AS_CLK~_77 output -attr @name ~ALTERA_AS_CLK~ -pg 1 -lvl 7 -x 1540 -y 210
+load port ~ALTERA_AS_nCSO0,ALTERA_MSEL0~_58 output -attr @name ~ALTERA_AS_nCSO0,ALTERA_MSEL0~ -pg 1 -lvl 7 -x 1540 -y 490
+load port ~ALTERA_AS_nCSO1,ALTERA_MSEL2~_92 output -attr @name ~ALTERA_AS_nCSO1,ALTERA_MSEL2~ -pg 1 -lvl 7 -x 1540 -y 610
+load port ~ALTERA_AS_nCSO2,ALTERA_MSEL1~_82 output -attr @name ~ALTERA_AS_nCSO2,ALTERA_MSEL1~ -pg 1 -lvl 7 -x 1540 -y 670
+load port ~ALTERA_AS_nCSO3~_104 output -attr @name ~ALTERA_AS_nCSO3~ -pg 1 -lvl 7 -x 1540 -y 730
+load port ~ALTERA_AS_nRST~_109 output -attr @name ~ALTERA_AS_nRST~ -pg 1 -lvl 7 -x 1540 -y 790
+load port ~ALTERA_OSC_CLK_1~_49 input -attr @name ~ALTERA_OSC_CLK_1~ -pg 1 -lvl 0 -x 0 -y 240
+load port ~CONF_DONE~_87 output -attr @name ~CONF_DONE~ -pg 1 -lvl 7 -x 1540 -y 850
+load portBus LEDR[0..2]_128 output 3 LEDR0_19 LEDR1_20 LEDR2_21 -attr @name LEDR[0..2] -portAttr LEDR0_19 @name LEDR0 -portAttr LEDR1_20 @name LEDR1 -portAttr LEDR2_21 @name LEDR2 -pg 1 -lvl 7 -x 1540 -y 30
+load inst auto_fab_0_2 auto_fab_0_2 {} -autohide -attr @name auto_fab_0 -attr @cell (alt_sld_fab_0) -pinAttr conf_reset_118 @name conf_reset -hierPinAttr conf_reset_118 @name conf_reset -pg 1 -lvl 2 -x 240 -y 50
+load inst uTestbed_7 uTestbed_7 {} -autohide -attr @name uTestbed -attr @cell (RunningLight) -pinAttr iClk~input_125 @name iClk~input -pinAttr ResetReleaseIpInst:reset_sync_n[1]_124 @name ResetReleaseIpInst:reset_sync_n[1] -pinBusAttr State[0..2]_129 @name State[0..2] -pinAttr State[0]_120 @name State[0] -pinAttr State[1]_121 @name State[1] -pinAttr State[2]_122 @name State[2] -hierPinAttr iClk~input_125 @name iClk~input -hierPinAttr ResetReleaseIpInst:reset_sync_n[1]_124 @name ResetReleaseIpInst:reset_sync_n[1] -hierPinBusAttr State[0..2]_129 @name State[0..2] -hierPinAttr State[0]_120 @name State[0] -hierPinAttr State[1]_121 @name State[1] -hierPinAttr State[2]_122 @name State[2] -pg 1 -lvl 4 -x 930 -y 50
+load inst ResetReleaseIpInst_8 ResetReleaseIpInst_8 {} -autohide -attr @name ResetReleaseIpInst -attr @cell (ResetReleaseIP) -pinAttr auto_fab_0:conf_reset_119 @name auto_fab_0:conf_reset -pinAttr iClk~input_126 @name iClk~input -pinAttr inKey2~input_127 @name inKey2~input -pinAttr reset_sync_n[1]_123 @name reset_sync_n[1] -hierPinAttr auto_fab_0:conf_reset_119 @name auto_fab_0:conf_reset -hierPinAttr iClk~input_126 @name iClk~input -hierPinAttr inKey2~input_127 @name inKey2~input -hierPinAttr reset_sync_n[1]_123 @name reset_sync_n[1] -pg 1 -lvl 3 -x 540 -y 90
+load inst LEDR0~output_24 LEDR0~output_24 {} -attr @name LEDR0~output -attr @cell IO_OBUF -pinAttr I_26 @name I -pinAttr O_27 @name O -pg 1 -lvl 5 -x 1110 -y 20
+load inst LEDR1~output_29 LEDR1~output_29 {} -attr @name LEDR1~output -attr @cell IO_OBUF -pinAttr I_31 @name I -pinAttr O_32 @name O -pg 1 -lvl 5 -x 1110 -y 80
+load inst LEDR2~output_34 LEDR2~output_34 {} -attr @name LEDR2~output -attr @cell IO_OBUF -pinAttr I_36 @name I -pinAttr O_37 @name O -pg 1 -lvl 5 -x 1110 -y 140
+load inst iClk~input_39 iClk~input_39 {} -attr @name iClk~input -attr @cell IO_IBUF -pinAttr I_41 @name I -pinAttr O_42 @name O -pg 1 -lvl 2 -x 240 -y 110
+load inst inKey2~input_44 inKey2~input_44 {} -attr @name inKey2~input -attr @cell IO_IBUF -pinAttr I_46 @name I -pinAttr O_47 @name O -pg 1 -lvl 2 -x 240 -y 170
+load inst ~ALTERA_AS_DATA1~~obuf_52 ~ALTERA_AS_DATA1~~obuf_52 {} -attr @name ~ALTERA_AS_DATA1~~obuf -attr @cell IO_OBUF -pinAttr I_54 @name I -pinAttr I_54 @vconn 1'h0 -pinAttr OE_55 @name OE -pinAttr OE_55 @vconn 1'h1 -pinAttr O_56 @name O -pg 1 -lvl 4 -x 930 -y 340
+load inst ~ALTERA_AS_nCSO0,ALTERA_MSEL0~~obuf_59 ~ALTERA_AS_nCSO0,ALTERA_MSEL0~~obuf_59 {} -attr @name ~ALTERA_AS_nCSO0,ALTERA_MSEL0~~obuf -attr @cell IO_OBUF -pinAttr I_61 @name I -pinAttr I_61 @vconn 1'h0 -pinAttr O_62 @name O -pg 1 -lvl 6 -x 1340 -y 480
+load inst ~ALTERA_AS_DATA2~~obuf_64 ~ALTERA_AS_DATA2~~obuf_64 {} -attr @name ~ALTERA_AS_DATA2~~obuf -attr @cell IO_OBUF -pinAttr I_66 @name I -pinAttr I_66 @vconn 1'h0 -pinAttr OE_67 @name OE -pinAttr OE_67 @vconn 1'h1 -pinAttr O_68 @name O -pg 1 -lvl 4 -x 930 -y 420
+load inst ~ALTERA_AS_DATA0~~obuf_71 ~ALTERA_AS_DATA0~~obuf_71 {} -attr @name ~ALTERA_AS_DATA0~~obuf -attr @cell IO_OBUF -pinAttr I_73 @name I -pinAttr I_73 @vconn 1'h0 -pinAttr OE_74 @name OE -pinAttr OE_74 @vconn 1'h1 -pinAttr O_75 @name O -pg 1 -lvl 4 -x 930 -y 260
+load inst ~ALTERA_AS_CLK~~obuf_78 ~ALTERA_AS_CLK~~obuf_78 {} -attr @name ~ALTERA_AS_CLK~~obuf -attr @cell IO_OBUF -pinAttr I_80 @name I -pinAttr I_80 @vconn 1'h0 -pinAttr O_81 @name O -pg 1 -lvl 6 -x 1340 -y 200
+load inst ~ALTERA_AS_nCSO2,ALTERA_MSEL1~~obuf_83 ~ALTERA_AS_nCSO2,ALTERA_MSEL1~~obuf_83 {} -attr @name ~ALTERA_AS_nCSO2,ALTERA_MSEL1~~obuf -attr @cell IO_OBUF -pinAttr I_85 @name I -pinAttr I_85 @vconn 1'h0 -pinAttr O_86 @name O -pg 1 -lvl 6 -x 1340 -y 660
+load inst ~CONF_DONE~~obuf_88 ~CONF_DONE~~obuf_88 {} -attr @name ~CONF_DONE~~obuf -attr @cell IO_OBUF -pinAttr I_90 @name I -pinAttr I_90 @vconn 1'h0 -pinAttr O_91 @name O -pg 1 -lvl 6 -x 1340 -y 840
+load inst ~ALTERA_AS_nCSO1,ALTERA_MSEL2~~obuf_93 ~ALTERA_AS_nCSO1,ALTERA_MSEL2~~obuf_93 {} -attr @name ~ALTERA_AS_nCSO1,ALTERA_MSEL2~~obuf -attr @cell IO_OBUF -pinAttr I_95 @name I -pinAttr I_95 @vconn 1'h0 -pinAttr O_96 @name O -pg 1 -lvl 6 -x 1340 -y 600
+load inst ~ALTERA_AS_DATA3~~obuf_98 ~ALTERA_AS_DATA3~~obuf_98 {} -attr @name ~ALTERA_AS_DATA3~~obuf -attr @cell IO_OBUF -pinAttr I_100 @name I -pinAttr I_100 @vconn 1'h0 -pinAttr OE_101 @name OE -pinAttr OE_101 @vconn 1'h1 -pinAttr O_102 @name O -pg 1 -lvl 4 -x 930 -y 540
+load inst ~ALTERA_AS_nCSO3~~obuf_105 ~ALTERA_AS_nCSO3~~obuf_105 {} -attr @name ~ALTERA_AS_nCSO3~~obuf -attr @cell IO_OBUF -pinAttr I_107 @name I -pinAttr I_107 @vconn 1'h0 -pinAttr O_108 @name O -pg 1 -lvl 6 -x 1340 -y 720
+load inst ~ALTERA_AS_nRST~~obuf_110 ~ALTERA_AS_nRST~~obuf_110 {} -attr @name ~ALTERA_AS_nRST~~obuf -attr @cell IO_OBUF -pinAttr I_112 @name I -pinAttr I_112 @vconn 1'h0 -pinAttr O_113 @name O -pg 1 -lvl 6 -x 1340 -y 780
+load inst LEDR0~pad_28 LEDR0~pad_28 {} -attr @name LEDR0~pad -attr @cell OUTPUT -pinAttr PADIN_32 @name PADIN -pinAttr SIMOUT_16 @name SIMOUT -pg 1 -lvl 6 -x 1340 -y 20
+load inst LEDR1~pad_33 LEDR1~pad_33 {} -attr @name LEDR1~pad -attr @cell OUTPUT -pinAttr PADIN_36 @name PADIN -pinAttr SIMOUT_20 @name SIMOUT -pg 1 -lvl 6 -x 1340 -y 80
+load inst LEDR2~pad_38 LEDR2~pad_38 {} -attr @name LEDR2~pad -attr @cell OUTPUT -pinAttr PADIN_40 @name PADIN -pinAttr SIMOUT_24 @name SIMOUT -pg 1 -lvl 6 -x 1340 -y 140
+load inst iClk~pad_43 iClk~pad_43 {} -attr @name iClk~pad -attr @cell INPUT -pinAttr SIMIN_44 @name SIMIN -pinAttr PADOUT_28 @name PADOUT -pg 1 -lvl 1 -x 80 -y 110
+load inst inKey2~pad_48 inKey2~pad_48 {} -attr @name inKey2~pad -attr @cell INPUT -pinAttr SIMIN_48 @name SIMIN -pinAttr PADOUT_32 @name PADOUT -pg 1 -lvl 1 -x 80 -y 170
+load inst ~ALTERA_OSC_CLK_1~~ibuf_50 ~ALTERA_OSC_CLK_1~~ibuf_50 {} -attr @name ~ALTERA_OSC_CLK_1~~ibuf -attr @cell IO_IBUF -pinAttr I_49 @name I -pg 1 -lvl 1 -x 80 -y 230
+load inst ~ALTERA_AS_DATA1~_51 ~ALTERA_AS_DATA1~_51 {} -attr @name ~ALTERA_AS_DATA1~ -attr @cell BIDIR -pinAttr PADIN_50 @name PADIN -pinAttr PADOUT_34 @name PADOUT -pg 1 -lvl 5 -x 1110 -y 340
+load inst ~ALTERA_AS_DATA1~~ibuf_57 ~ALTERA_AS_DATA1~~ibuf_57 {} -attr @name ~ALTERA_AS_DATA1~~ibuf -attr @cell IO_IBUF -pinAttr I_56 @name I -pg 1 -lvl 6 -x 1340 -y 340
+load inst ~ALTERA_AS_DATA2~_63 ~ALTERA_AS_DATA2~_63 {} -attr @name ~ALTERA_AS_DATA2~ -attr @cell BIDIR -pinAttr PADIN_61 @name PADIN -pinAttr PADOUT_42 @name PADOUT -pg 1 -lvl 5 -x 1110 -y 420
+load inst ~ALTERA_AS_DATA2~~ibuf_69 ~ALTERA_AS_DATA2~~ibuf_69 {} -attr @name ~ALTERA_AS_DATA2~~ibuf -attr @cell IO_IBUF -pinAttr I_67 @name I -pg 1 -lvl 6 -x 1340 -y 420
+load inst ~ALTERA_AS_DATA0~_70 ~ALTERA_AS_DATA0~_70 {} -attr @name ~ALTERA_AS_DATA0~ -attr @cell BIDIR -pinAttr PADIN_68 @name PADIN -pinAttr PADOUT_47 @name PADOUT -pg 1 -lvl 5 -x 1110 -y 260
+load inst ~ALTERA_AS_DATA0~~ibuf_76 ~ALTERA_AS_DATA0~~ibuf_76 {} -attr @name ~ALTERA_AS_DATA0~~ibuf -attr @cell IO_IBUF -pinAttr I_74 @name I -pg 1 -lvl 6 -x 1340 -y 260
+load inst ~ALTERA_AS_DATA3~_97 ~ALTERA_AS_DATA3~_97 {} -attr @name ~ALTERA_AS_DATA3~ -attr @cell BIDIR -pinAttr PADIN_91 @name PADIN -pinAttr PADOUT_64 @name PADOUT -pg 1 -lvl 5 -x 1110 -y 540
+load inst ~ALTERA_AS_DATA3~~ibuf_103 ~ALTERA_AS_DATA3~~ibuf_103 {} -attr @name ~ALTERA_AS_DATA3~~ibuf -attr @cell IO_IBUF -pinAttr I_97 @name I -pg 1 -lvl 6 -x 1340 -y 540
+load net I_12 -ground -attr @name {} -pin ~ALTERA_AS_DATA1~~obuf_52 I_54
+load net OE_13 -power -attr @name {} -pin ~ALTERA_AS_DATA1~~obuf_52 OE_55
+load net I_17 -ground -attr @name {} -pin ~ALTERA_AS_nCSO0,ALTERA_MSEL0~~obuf_59 I_61
+load net I_20 -ground -attr @name {} -pin ~ALTERA_AS_DATA2~~obuf_64 I_66
+load net OE_21 -power -attr @name {} -pin ~ALTERA_AS_DATA2~~obuf_64 OE_67
+load net I_25 -ground -attr @name {} -pin ~ALTERA_AS_DATA0~~obuf_71 I_73
+load net OE_26 -power -attr @name {} -pin ~ALTERA_AS_DATA0~~obuf_71 OE_74
+load net I_30 -ground -attr @name {} -pin ~ALTERA_AS_CLK~~obuf_78 I_80
+load net I_33 -ground -attr @name {} -pin ~ALTERA_AS_nCSO2,ALTERA_MSEL1~~obuf_83 I_85
+load net I_36 -ground -attr @name {} -pin ~CONF_DONE~~obuf_88 I_90
+load net I_39 -ground -attr @name {} -pin ~ALTERA_AS_nCSO1,ALTERA_MSEL2~~obuf_93 I_95
+load net I_42 -ground -attr @name {} -pin ~ALTERA_AS_DATA3~~obuf_98 I_100
+load net OE_43 -power -attr @name {} -pin ~ALTERA_AS_DATA3~~obuf_98 OE_101
+load net I_47 -ground -attr @name {} -pin ~ALTERA_AS_nCSO3~~obuf_105 I_107
+load net I_50 -ground -attr @name {} -pin ~ALTERA_AS_nRST~~obuf_110 I_112
+load net conf_reset_59 -attr @name conf_reset -pin ResetReleaseIpInst_8 auto_fab_0:conf_reset_119 -pin auto_fab_0_2 conf_reset_118
+netloc conf_reset_59 1 2 1 380J 60n
+load net State[0]_61 -attr @name State[0] -pin LEDR0~output_24 I_26 -pin uTestbed_7 State[0]_120
+load net State[1]_63 -attr @name State[1] -pin LEDR1~output_29 I_31 -pin uTestbed_7 State[1]_121
+load net State[2]_65 -attr @name State[2] -pin LEDR2~output_34 I_36 -pin uTestbed_7 State[2]_122
+load net OUTPUT_67 -attr @name iClk -port iClk_22 -pin iClk~pad_43 SIMIN_44
+netloc OUTPUT_67 1 0 1 NJ 120
+load net reset_sync_n[1]_70 -attr @name reset_sync_n[1] -pin ResetReleaseIpInst_8 reset_sync_n[1]_123 -pin uTestbed_7 ResetReleaseIpInst:reset_sync_n[1]_124
+netloc reset_sync_n[1]_70 1 3 1 730 60n
+load net OUTPUT_74 -attr @name inKey2 -port inKey2_23 -pin inKey2~pad_48 SIMIN_48
+netloc OUTPUT_74 1 0 1 NJ 180
+load net O_76 -attr @name LEDR0~output:O -pin LEDR0~output_24 O_27 -pin LEDR0~pad_28 PADIN_32
+netloc O_76 1 5 1 NJ 30
+load net SIMOUT_77 -attr @name LEDR0~pad:SIMOUT -pin LEDR0~pad_28 SIMOUT_16 -port LEDR0_19
+load net O_78 -attr @name LEDR1~output:O -pin LEDR1~output_29 O_32 -pin LEDR1~pad_33 PADIN_36
+netloc O_78 1 5 1 NJ 90
+load net SIMOUT_79 -attr @name LEDR1~pad:SIMOUT -pin LEDR1~pad_33 SIMOUT_20 -port LEDR1_20
+load net O_80 -attr @name LEDR2~output:O -pin LEDR2~output_34 O_37 -pin LEDR2~pad_38 PADIN_40
+netloc O_80 1 5 1 NJ 150
+load net SIMOUT_81 -attr @name LEDR2~pad:SIMOUT -pin LEDR2~pad_38 SIMOUT_24 -port LEDR2_21
+load net O_83 -attr @name iClk~input:O -pin ResetReleaseIpInst_8 iClk~input_126 -pin iClk~input_39 O_42 -pin uTestbed_7 iClk~input_125
+netloc O_83 1 2 2 400 40 710
+load net PADOUT_85 -attr @name iClk~pad:PADOUT -pin iClk~input_39 I_41 -pin iClk~pad_43 PADOUT_28
+netloc PADOUT_85 1 1 1 NJ 120
+load net O_87 -attr @name inKey2~input:O -pin ResetReleaseIpInst_8 inKey2~input_127 -pin inKey2~input_44 O_47
+netloc O_87 1 2 1 380J 140n
+load net PADOUT_88 -attr @name inKey2~pad:PADOUT -pin inKey2~input_44 I_46 -pin inKey2~pad_48 PADOUT_32
+netloc PADOUT_88 1 1 1 NJ 180
+load net PADOUT_89 -attr @name ~ALTERA_OSC_CLK_1~ -port ~ALTERA_OSC_CLK_1~_49 -pin ~ALTERA_OSC_CLK_1~~ibuf_50 I_49
+netloc PADOUT_89 1 0 1 NJ 240
+load net PADOUT_90 -attr @name ~ALTERA_AS_DATA1~:PADOUT -pin ~ALTERA_AS_DATA1~_51 PADOUT_34 -pin ~ALTERA_AS_DATA1~~ibuf_57 I_56
+netloc PADOUT_90 1 5 1 NJ 350
+load net O_91 -attr @name ~ALTERA_AS_DATA1~~obuf:O -pin ~ALTERA_AS_DATA1~_51 PADIN_50 -pin ~ALTERA_AS_DATA1~~obuf_52 O_56
+netloc O_91 1 4 1 NJ 350
+load net O_92 -attr @name ~ALTERA_AS_nCSO0,ALTERA_MSEL0~~obuf:O -port ~ALTERA_AS_nCSO0,ALTERA_MSEL0~_58 -pin ~ALTERA_AS_nCSO0,ALTERA_MSEL0~~obuf_59 O_62
+netloc O_92 1 6 1 NJ 490
+load net PADOUT_93 -attr @name ~ALTERA_AS_DATA2~:PADOUT -pin ~ALTERA_AS_DATA2~_63 PADOUT_42 -pin ~ALTERA_AS_DATA2~~ibuf_69 I_67
+netloc PADOUT_93 1 5 1 NJ 430
+load net O_94 -attr @name ~ALTERA_AS_DATA2~~obuf:O -pin ~ALTERA_AS_DATA2~_63 PADIN_61 -pin ~ALTERA_AS_DATA2~~obuf_64 O_68
+netloc O_94 1 4 1 NJ 430
+load net PADOUT_95 -attr @name ~ALTERA_AS_DATA0~:PADOUT -pin ~ALTERA_AS_DATA0~_70 PADOUT_47 -pin ~ALTERA_AS_DATA0~~ibuf_76 I_74
+netloc PADOUT_95 1 5 1 NJ 270
+load net O_96 -attr @name ~ALTERA_AS_DATA0~~obuf:O -pin ~ALTERA_AS_DATA0~_70 PADIN_68 -pin ~ALTERA_AS_DATA0~~obuf_71 O_75
+netloc O_96 1 4 1 NJ 270
+load net O_97 -attr @name ~ALTERA_AS_CLK~~obuf:O -port ~ALTERA_AS_CLK~_77 -pin ~ALTERA_AS_CLK~~obuf_78 O_81
+netloc O_97 1 6 1 NJ 210
+load net O_98 -attr @name ~ALTERA_AS_nCSO2,ALTERA_MSEL1~~obuf:O -port ~ALTERA_AS_nCSO2,ALTERA_MSEL1~_82 -pin ~ALTERA_AS_nCSO2,ALTERA_MSEL1~~obuf_83 O_86
+netloc O_98 1 6 1 NJ 670
+load net O_99 -attr @name ~CONF_DONE~~obuf:O -port ~CONF_DONE~_87 -pin ~CONF_DONE~~obuf_88 O_91
+netloc O_99 1 6 1 NJ 850
+load net O_100 -attr @name ~ALTERA_AS_nCSO1,ALTERA_MSEL2~~obuf:O -port ~ALTERA_AS_nCSO1,ALTERA_MSEL2~_92 -pin ~ALTERA_AS_nCSO1,ALTERA_MSEL2~~obuf_93 O_96
+netloc O_100 1 6 1 NJ 610
+load net PADOUT_101 -attr @name ~ALTERA_AS_DATA3~:PADOUT -pin ~ALTERA_AS_DATA3~_97 PADOUT_64 -pin ~ALTERA_AS_DATA3~~ibuf_103 I_97
+netloc PADOUT_101 1 5 1 NJ 550
+load net O_102 -attr @name ~ALTERA_AS_DATA3~~obuf:O -pin ~ALTERA_AS_DATA3~_97 PADIN_91 -pin ~ALTERA_AS_DATA3~~obuf_98 O_102
+netloc O_102 1 4 1 NJ 550
+load net O_103 -attr @name ~ALTERA_AS_nCSO3~~obuf:O -port ~ALTERA_AS_nCSO3~_104 -pin ~ALTERA_AS_nCSO3~~obuf_105 O_108
+netloc O_103 1 6 1 NJ 730
+load net O_104 -attr @name ~ALTERA_AS_nRST~~obuf:O -port ~ALTERA_AS_nRST~_109 -pin ~ALTERA_AS_nRST~~obuf_110 O_113
+netloc O_104 1 6 1 NJ 790
+load netBundle @SIMOUT_ 3 SIMOUT_77 SIMOUT_79 SIMOUT_81 -autobundled
+netbloc @SIMOUT_ 1 6 1 1520 30n
+load netBundle @State 3 State[0]_61 State[1]_63 State[2]_65 -autobundled
+netbloc @State 1 4 1 1070 30n
+levelinfo -pg 1 0 80 240 540 930 1110 1340 1540
+pagesize -pg 1 -db -bbox -sgen -170 0 1810 890
+show
+fullfit
+#
+# initialize ictrl to current module _1 {}
+ictrl init {} |
+ictrl property autohide 1
+ictrl property addSubpinInfo 1
+ictrl property addSubportInfo 1
+ictrl property addFillcolor12 0

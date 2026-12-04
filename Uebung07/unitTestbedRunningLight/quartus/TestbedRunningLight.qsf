@@ -15,7 +15,7 @@ set_global_assignment -name BOARD default
 # Source files
 # ============
 set_global_assignment -name VHDL_FILE "../src/TestbedRunningLight-e.vhd"
-set_global_assignment -name VHDL_FILE "../src/TestbedRunningLight-OneProcessWithCase-a.vhd"
+set_global_assignment -name VHDL_FILE "../src/TestbedRunningLight-TwoProcessesWithCase-a.vhd"
 set_global_assignment -name VHDL_FILE "../../unitRunningLight/src/RunningLight-e.vhd"
 set_global_assignment -name VHDL_FILE "../../unitRunningLight/src/RunningLight-OneProcessWithCase-a.vhd"
 set_global_assignment -name VHDL_FILE "../../unitRunningLight/src/RunningLight-TwoProcessesHandmade-a.vhd"
